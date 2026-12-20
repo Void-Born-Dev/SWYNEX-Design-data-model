@@ -1,0 +1,4 @@
+row_number,listing_id,provider,category,price,status,reason
+3,LISTING-0101,,Home,200,open,provider is required
+4,LISTING-0102,Provider B,Office,-50,open,Price cannot be negative
+5,LISTING-0103,Provider C,Home,150,sold,`sold` is not a valid enum value for path `status`.

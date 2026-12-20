@@ -1,0 +1,5 @@
+listing_id,provider,category,price,status
+LISTING-0100,Provider A,Home,200,open
+LISTING-0101,,Home,200,open
+LISTING-0102,Provider B,Office,-50,open
+LISTING-0103,Provider C,Home,150,sold
