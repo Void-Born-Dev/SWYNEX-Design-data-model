@@ -23,7 +23,7 @@ ASSUMPTIONS.md            assumptions, decisions and limitations
 ## How to run
 Requires Node.js. No database is needed. Run all commands from the project root.
 
-```
+```bash
 git clone https://github.com/Void-Born-Dev/SWYNEX-Design-data-model.git
 cd SWYNEX-Design-data-model
 npm install
